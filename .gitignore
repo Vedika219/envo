@@ -1,0 +1,18 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+nature_env/
+.venv/
+venv/
+
+# Local database
+*.db
+
+# Environment variables and secrets
+.env
+
+# Old reference files
+reference_old/
